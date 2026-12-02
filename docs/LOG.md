@@ -3,6 +3,16 @@
 
 ---
 
+## 2026-12-02 — Claude (Opus 5.5), claude.ai — Выбор платы: DISCO vs DISC1
+**Сделано** — сравнены STM32F429I-DISCO и DISC1 по документации ST и форуму ST Community. Вывод: DISCO подходит для проекта.
+**Решения** — D-017 (PROPOSED): допустима б/у DISCO; добавлен USB-UART в BOM.
+**Файлы** — docs/DECISIONS.md, docs/BOM.md, docs/CURRENT_STATUS.md, docs/LOG.md.
+**Ветка/PR** — docs/context-bootstrap, PR #1 (ждёт merge автором).
+**Проверки** — только документация, железо не проверялось.
+**Следующее действие** — автор выбирает/проверяет плату на Авито по чек-листу; затем — модуль WM8960 (бюджетный вариант).
+
+---
+
 ## 2026-12-02 — Claude (Opus 5.5), claude.ai — Bootstrap контекста в репозиторий
 **Сделано**
 - Прочитан ChatGPT-чат «Промт для Клода» (https://chatgpt.com/share/6b0fcec4-8604-83ed-846f-2187e82ff603). В нём ChatGPT восстановил историю проекта (авг–ноя 2026) и собрал мастер-промт, затем текст описания Claude Project и три MD-файла. Сводка — `docs/history/2026-12-02_chatgpt_master_prompt.md`.
