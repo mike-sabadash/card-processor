@@ -17,7 +17,7 @@ Every agent session, before ending:
 ## Rules
 Repository: https://github.com/mike-sabadash/card-processor. `main` is the shared source of confirmed decisions. Read existing files before editing; do not overwrite unrelated work.
 
-- Work in a separate branch and PR; run available checks and report exact results. No destructive actions, purchases or major product changes without the author's approval. (Repo settings authorize Claude to merge its own docs PRs.)
+- Work in a separate branch and PR; run available checks and report exact results. No merge, destructive actions, purchases or major product changes without the author's approval.
 - Preserve two physical cards, three knobs per card, A / A+B / B toggle and 2.4-inch touch display. Do not turn the product into a conventional stompbox.
 - Prioritize verified electronics and functional architecture over renders.
 - Status labels: CONFIRMED, HISTORICAL, PROPOSED, UNVERIFIED, VERIFIED, REJECTED. Record source, date and reason. Never invent pinouts, component values, source links or test results.
